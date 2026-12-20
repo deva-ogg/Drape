@@ -5,7 +5,7 @@
 <p align="center">Plan outfits around clothes you own and recreate looks you discover.</p>
 
 <p align="center">
-  <strong><a href="https://drape-wardrobe-theta.vercel.app/">Open the live app ↗</a></strong>
+  <strong><a href="https://drape-wardrobe-theta.vercel.app/">Open the live app</a></strong>
   &nbsp; · &nbsp; <a href="#screenshots">Screenshots</a>
   &nbsp; · &nbsp; <a href="#local-development">Local development</a>
   &nbsp; · &nbsp; <a href="docs/deployment.md">Deployment guide</a>
@@ -17,9 +17,11 @@
 
 ## Screenshots
 
-| Outfit ideas | Discover | Recreate with my wardrobe |
-| :---: | :---: | :---: |
-| [![Weekend outfits built around wide-leg jeans](docs/screenshots/outfits.jpg)](docs/screenshots/outfits.jpg) | [![Weekly challenge and the Soft tailoring look from Drape Studio](docs/screenshots/discover.jpg)](docs/screenshots/discover.jpg) | [![Side-by-side comparison of the original outfit and pieces from a demo wardrobe](docs/screenshots/recreate.jpg)](docs/screenshots/recreate.jpg) |
+<p align="center">
+  <a href="docs/screenshots/outfits.jpg"><img width="32%" src="docs/screenshots/outfits.jpg" alt="Weekend outfit ideas built around wide-leg jeans"></a>
+  <a href="docs/screenshots/discover.jpg"><img width="32%" src="docs/screenshots/discover.jpg" alt="Discover with the weekly challenge and Soft tailoring from Drape Studio"></a>
+  <a href="docs/screenshots/recreate.jpg"><img width="32%" src="docs/screenshots/recreate.jpg" alt="Recreate compares the original outfit with pieces from a demo wardrobe"></a>
+</p>
 
 In **Soft tailoring**, the original outfit pairs a blue Oxford shirt and gray trousers with black loafers. The demo wardrobe has the shirt and trousers, but its only shoes are white sneakers. Drape labels them as an alternative and lets you swap or skip them before saving.
 
