@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "google-auth-library": "11.4.1",
+    "onnxruntime-web": "1.22.0"
+  }
+}
