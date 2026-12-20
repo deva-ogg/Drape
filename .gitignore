@@ -13,6 +13,17 @@ web/public/
 *.jpeg
 *.png
 !web/icons/*.png
+!android/src/main/res/mipmap-*/ic_launcher.png
+!android/src/main/res/drawable-nodpi/foreground.png
+*.p12
+*.jks
+*.keystore
+*.dpapi
+*.apk
+*.aab
+android/.gradle/
+android/build/
+android/local.properties
 *.webp
 coverage/
 test-results/

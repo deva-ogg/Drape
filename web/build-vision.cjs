@@ -20,6 +20,8 @@ async function build(){
  fs.mkdirSync(folder,{recursive:true});
  const shell=['index.html','drape.js','privacy.html','vision-worker.js','ai-notices.txt','mobile.css','app.webmanifest',...fs.readdirSync('icons').sort().map(name=>'icons/'+name)];
  fs.mkdirSync('public/icons',{recursive:true});
+ fs.mkdirSync('public/.well-known',{recursive:true});
+ fs.copyFileSync('.well-known/assetlinks.json','public/.well-known/assetlinks.json');
  const revision=crypto.createHash('sha256');
  for(const name of shell){
   const data=fs.readFileSync(name);

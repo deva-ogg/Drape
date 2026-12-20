@@ -43,6 +43,8 @@ Guest wardrobes stay in the current browser. Sign in to sync a private wardrobe 
 
 ## Install on your phone
 
+The [Android project](android/) packages Drape as a signed APK for direct sharing. You can also install Drape from the browser on Android or iOS.
+
 Open the [install guide](https://drape-wardrobe-theta.vercel.app/?install=1) on your phone. On a computer, the guide shows a QR code you can scan.
 
 - **Android** · Open Drape in Chrome and tap **Install**. If the prompt is unavailable, open Chrome’s menu and choose **Install and create shortcut** or **Add to Home screen**, then **Install**.

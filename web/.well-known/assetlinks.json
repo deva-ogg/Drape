@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deva_ogg.drape",
+      "sha256_cert_fingerprints": ["F3:B5:74:7F:E0:31:19:CB:7F:F7:ED:D9:0B:05:F7:87:0B:08:E9:60:42:3B:B1:2C:D2:98:B7:2F:DC:82:A2:0D"]
+    }
+  }
+]

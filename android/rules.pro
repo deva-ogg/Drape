@@ -1,0 +1,3 @@
+-keep public class io.github.deva_ogg.drape.LauncherActivity { public <init>(); }
+-keep class android.support.customtabs.ICustomTabsCallback$Stub { *; }
+-keep class android.support.customtabs.ICustomTabsService$Stub { *; }
