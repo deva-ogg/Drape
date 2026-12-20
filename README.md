@@ -6,6 +6,7 @@
 
 <p align="center">
   <strong><a href="https://drape-wardrobe-theta.vercel.app/">Open the live app</a></strong>
+  &nbsp; · &nbsp; <a href="https://drape-wardrobe-theta.vercel.app/?install=1">Install on your phone</a>
   &nbsp; · &nbsp; <a href="#screenshots">Screenshots</a>
   &nbsp; · &nbsp; <a href="#local-development">Local development</a>
   &nbsp; · &nbsp; <a href="docs/deployment.md">Deployment guide</a>
@@ -39,6 +40,17 @@ Drape first looks for clothes in the same category. It ranks candidates by garme
 **Photo recognition runs in your browser.** A web worker runs TinyCLIP and MoveNet through ONNX Runtime Web. You can correct the suggestions, especially when clothing is layered or partly hidden. See the [model credits](web/ai-notices.txt).
 
 Guest wardrobes stay in the current browser. Sign in to sync a private wardrobe across devices and use Discover. Publishing shares a copy of the selected items or outfit photo with other signed-in members. [Read the privacy notice](https://drape-wardrobe-theta.vercel.app/privacy.html).
+
+## Install on your phone
+
+Open the [install guide](https://drape-wardrobe-theta.vercel.app/?install=1) on your phone. On a computer, the guide shows a QR code you can scan.
+
+- **Android** · Open Drape in Chrome and tap **Install**. If the prompt is unavailable, open Chrome’s menu and choose **Install and create shortcut** or **Add to Home screen**, then **Install**.
+- **iPhone and iPad** · Open Drape in Safari and choose **Share → Add to Home Screen**. Enable **Open as Web App** if shown, then tap **Add**.
+
+Sign in with the same account to sync your wardrobe. If you started as a guest, sign in and use **Import guest wardrobe** in the original browser first. A home-screen app can use separate storage.
+
+After the first online visit finishes caching the app, you can browse guest pieces and plan looks offline. Account sync, Discover and the first download of the photo recognition models need a connection.
 
 ## Local development
 

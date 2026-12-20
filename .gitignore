@@ -12,6 +12,7 @@ web/public/
 *.jpg
 *.jpeg
 *.png
+!web/icons/*.png
 *.webp
 coverage/
 test-results/

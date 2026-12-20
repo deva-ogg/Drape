@@ -8,6 +8,10 @@ The hosted Drape app already has a database. The setup below is for a **new depl
 
 Choose the final HTTPS origin for the app. Update `origin` in [`src/wardrobe.cjs`](../src/wardrobe.cjs) to that exact origin without a trailing slash. The API checks this value on each request. Update [the privacy notice](../web/privacy.html) with the appropriate operator, contact details and data location.
 
+For a custom domain, replace [the install QR code](../web/icons/install.png) with one pointing to `https://your-domain.example/?install=1` and change the hostname check in [the install guide](../src/mobile.js). Other hosts hide the QR code so visitors stay on the correct deployment. Serve the app at the root of the HTTPS origin.
+
+The build generates a new service worker revision when the app shell changes. The worker caches only the listed static files. Keep API responses and user photos out of that list. To test an update, close all open Drape windows, reopen the app online, then check that a saved guest outfit opens offline.
+
 Configure these environment variables on Vercel. Keep the values out of the repository and browser bundle.
 
 | Variable | Value |

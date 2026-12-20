@@ -158,6 +158,7 @@ async function startCloud(){
   }
  }
  refreshButton();document.querySelector('header').inert=false;loading=false;render();
+ launchMobile();
 }
 async function checkChanges(){
  if(!account||pending||saving||fetching||loading||modal.open||document.hidden||Date.now()-lastCheck<15000)return;

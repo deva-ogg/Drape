@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Drape">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#ffffff">
 <title>Drape • Your wardrobe</title>
 <meta name="description" content="Add clothing photos, build outfits for different occasions, and save your favorite looks. Log in to access your wardrobe across devices.">
@@ -267,15 +273,17 @@ button:disabled{opacity:.55;cursor:default}
 .tagRow button{height:36px}
 .picker:empty,.picker[hidden]{display:none}
 </style>
+<link rel="stylesheet" href="/mobile.css">
 </head>
 <body>
 <header inert><div class="wrap">
 <button class="brand" data-nav="wardrobe" aria-label="Drape home"><svg viewBox="0 0 48 43" aria-hidden="true"><path stroke-width="2.8" d="M17.8 12.4a5 5 0 1 1 7.3 4.4c-1.8.9-2.4 1.9-2.4 4.1L3.8 32.3a2.6 2.6 0 0 0 1.4 4.8h35.2a2.6 2.6 0 0 0 1.4-4.8L22.7 20.9"/><path fill="currentColor" stroke-width="1" d="M38 2c1.1 7 2.7 8.4 8.5 9.5-5.8 1.1-7.4 2.8-8.5 9.5-1.2-6.7-2.7-8.4-8.6-9.5C35.3 10.4 36.8 9 38 2Z"/></svg>Drape</button>
 <nav aria-label="Main"></nav>
-<div class="authTools"><button id="account">Log in</button><button class="btn" id="add" data-do="upload">+ Add clothes</button></div>
+<div class="authTools"><button class="installLink" id="installTop" hidden>Install</button><button id="account">Log in</button><button class="btn" id="add" aria-label="Add clothes" data-do="upload">+ Add clothes</button></div>
 </div></header>
 <div hidden id="storage" role="alert">Browser storage is unavailable. Changes will only last until you close or reload this page.</div>
-<div id="sync" role="status" hidden></div><main class="wrap" id="main"><p class="muted" style="padding:44px 0">Loading wardrobe…</p></main><footer class="wrap" style="padding-bottom:28px;color:#465271;font-size:14px"><a href="/privacy.html">Privacy</a></footer>
+<div id="offline" role="status" hidden></div>
+<div id="sync" role="status" hidden></div><main class="wrap" id="main"><p class="muted" style="padding:44px 0">Loading wardrobe…</p></main><footer class="wrap" style="padding-bottom:28px;color:#465271;font-size:14px"><a href="/privacy.html">Privacy</a><button class="installLink" id="installBottom" hidden>Install Drape</button></footer>
 <template id="banner"><section class="hero">
 <div><h1>What should I wear?</h1><p>Get outfit ideas from the clothes in your wardrobe.</p>
 <button class="btn dark" data-nav="outfits">Get outfit ideas</button></div>

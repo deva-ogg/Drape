@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Drape",
+  "short_name": "Drape",
+  "description": "Plan outfits with clothes you own, save looks and recreate styles from the community.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "lang": "en",
+  "categories": ["lifestyle", "social"],
+  "icons": [
+    { "src": "/icons/drape-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/drape-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/drape-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Add clothes", "url": "/?open=add" },
+    { "name": "Outfit ideas", "url": "/?open=outfits" },
+    { "name": "Saved looks", "url": "/?open=saved" }
+  ]
+}

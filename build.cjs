@@ -9,6 +9,7 @@ const client = [
   read('recognition.js'),
   read('social.js'),
   read('recovery.js'),
+  read('mobile.js'),
   read('cloud.js')
 ].join('\n');
 const server = ['wardrobe.cjs', 'kinds.js', 'community.cjs'].map(read).join('\n');
